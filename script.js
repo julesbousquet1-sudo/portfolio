@@ -77,7 +77,7 @@ function cards(a,id){
     });
   });
 }
-cards(data.articles,'articles-grid');cards(data.enquetes,'enquetes-grid');cards(data.radio.slice(0,4),'radio-sounds-grid');cards(data.radio.slice(4,6),'radio-emissions-grid');cards(data.radio.slice(6,8),'radio-narrations-grid');cards(data.video.slice(2,5),'video-formats-grid');cards(data.video.slice(0,1),'video-motion-grid');cards(data.video.slice(1,3),'video-trash-talk-grid');
+cards(data.articles,'articles-grid');cards(data.enquetes,'enquetes-grid');cards(data.radio.slice(0,4),'radio-sounds-grid');cards(data.radio.slice(4,6),'radio-emissions-grid');cards(data.radio.slice(6,8),'radio-narrations-grid');cards(data.video.slice(3,6),'video-formats-grid');cards(data.video.slice(0,1),'video-motion-grid');cards(data.video.slice(1,3),'video-trash-talk-grid');
 const menu=document.getElementById('menu');const nav=document.querySelector('.site-nav');if(menu&&nav){
   let menuCloseTimer;
   const openMenu=()=>{clearTimeout(menuCloseTimer);nav.classList.add('open');};
