@@ -20,6 +20,7 @@ radio:[
 video:[
 {cat:"Motion design",title:"Comment fonctionne une saison NFL ?",desc:"Vidéo <i>motion design</i> réalisée sur Adobe After Effects",media:"Vidéo",date:"MP4",url:"Séquence 01.mp4",video:true},
 {cat:"Face cam",title:"Extrait d’un passage dans le média TrashTalk",desc:"Vidéo tournée dans les studios de TrashTalk au cours de mon contrat chez eux.",media:"Vidéo",date:"MP4",url:"received_3287063024788488.mp4",video:true},
+{cat:"Face cam",title:"Nouvelle vidéo face cam",desc:"Un format face cam autour de l’actualité et du sport.",media:"Vidéo",date:"MP4",url:"WhatsApp Video 2026-12-16 at 20.34.39.mp4",video:true},
 {cat:"Reportage",title:"Reportage au sein de la Tony Parker Academy",desc:"Interviews, prise d’images et voix off",media:"YouTube",date:"Vidéo",url:"https://youtu.be/hv1vBZK2mQU?si=yh_ZlQWFNtijvx-a",youtube:true},
 {cat:"Reportage",title:"Immersion dans un déplacement du BCTM",desc:"Montage d’un reportage immersif avec l’équipe féminine de La Tronche.",media:"YouTube",date:"Vidéo",url:"https://youtu.be/4VHMBrfpQUc?si=0qI-iTrc8zvhcI9z",youtube:true},
 {cat:"Reportage",title:"Reportage au planétarium de Saint-Etienne",desc:"Prise d’images et voix off",media:"Instagram",date:"Reel",url:"https://www.instagram.com/reel/DCFQv_vObfv/?utm_source=ig_web_copy_link&stkn=",instagram:true}
@@ -76,7 +77,7 @@ function cards(a,id){
     });
   });
 }
-cards(data.articles,'articles-grid');cards(data.enquetes,'enquetes-grid');cards(data.radio.slice(0,4),'radio-sounds-grid');cards(data.radio.slice(4,6),'radio-emissions-grid');cards(data.radio.slice(6,8),'radio-narrations-grid');cards(data.video.slice(2,5),'video-formats-grid');cards(data.video.slice(0,1),'video-motion-grid');cards(data.video.slice(1,2),'video-trash-talk-grid');
+cards(data.articles,'articles-grid');cards(data.enquetes,'enquetes-grid');cards(data.radio.slice(0,4),'radio-sounds-grid');cards(data.radio.slice(4,6),'radio-emissions-grid');cards(data.radio.slice(6,8),'radio-narrations-grid');cards(data.video.slice(2,5),'video-formats-grid');cards(data.video.slice(0,1),'video-motion-grid');cards(data.video.slice(1,3),'video-trash-talk-grid');
 const menu=document.getElementById('menu');const nav=document.querySelector('.site-nav');if(menu&&nav){
   let menuCloseTimer;
   const openMenu=()=>{clearTimeout(menuCloseTimer);nav.classList.add('open');};
