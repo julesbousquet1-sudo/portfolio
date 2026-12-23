@@ -1237,3 +1237,21 @@
     object-fit:contain!important;
   }
 }
+
+
+/* Face cam Voyager 1 — vidéo plus compacte, avant TrashTalk */
+.video-page #video-apparition .video-single-grid .card:first-child{
+  width:min(620px,100%)!important;
+  justify-self:center!important;
+}
+.video-page #video-apparition .video-single-grid .card:first-child .portfolio-video{
+  width: min(100%, 390px)!important;
+  max-height: 230px!important;
+  object-fit:contain!important;
+}
+@media(max-width:800px){
+  .video-page #video-apparition .video-single-grid .card:first-child .portfolio-video{
+    width:min(100%,320px)!important;
+    max-height:200px!important;
+  }
+}
